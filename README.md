@@ -9,9 +9,6 @@ An offline Android app that helps radio amateurs build compact indoor antennas f
 - Dimensions, wiring diagrams, formulas, materials and assembly tips
 - The app interface is in Russian
 
-## Build the APK
-GitHub Actions runs `.github/workflows/build.yml`, which unpacks `antenna-ub3bfl.zip` and builds a debug APK. Download it from the `antenna-apk` artifact of the workflow run.
-
 ## Safety
 All dimensions are approximate starting values: trim and check SWR. Start with 1–5 W. Magnetic loops and helical antennas carry high RF voltage, so never touch them while transmitting.
 
